@@ -1,0 +1,11 @@
+models/*.pt
+cache/
+benchmarks/results/
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+yolov8n.pt
+.DS_Store
+*.plan.md
